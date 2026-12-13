@@ -30,22 +30,22 @@
     "ist": 10.8
   },
   "cg_v3": {
-    "label": "V3 \u00b7 Canopy interior",
+    "label": "V3 \u00b7 Stage from the seating",
     "eye": [
-      89.842,
+      91.057,
       2.7,
-      -209.753
+      -214.401
     ],
     "target": [
-      76.701,
-      2.5,
-      -221.991
+      76.361,
+      3.15,
+      -224.292
     ],
-    "fov": 58.72,
+    "fov": 57.38,
     "ist": 9.6
   },
   "cg_v4": {
-    "label": "V4 \u00b7 Platform from seating",
+    "label": "V4 \u00b7 View from the stage",
     "eye": [
       75.306,
       3.3,
@@ -92,16 +92,16 @@
   "cg_v7": {
     "label": "V7 \u00b7 Ghat steps eye level",
     "eye": [
-      122.113,
+      121.233,
       2.7,
-      -188.781
+      -185.912
     ],
     "target": [
-      129.935,
-      1.65,
-      -214.303
+      128.763,
+      1.25,
+      -210.478
     ],
-    "fov": 47.52,
+    "fov": 45.75,
     "ist": 14.8
   },
   "cg_v8": {
@@ -120,33 +120,33 @@
     "ist": 17.86
   },
   "cg_v9": {
-    "label": "V9 \u00b7 Across drain (south bank)",
+    "label": "V9 \u00b7 Across the drain from the footpath",
     "eye": [
-      64.687,
+      72.892,
       2.6,
-      -151.57
+      -151.042
     ],
     "target": [
-      97.282,
-      -1.9,
-      -196.49
+      109.326,
+      4.5,
+      -208.487
     ],
-    "fov": 53.7,
+    "fov": 45.75,
     "ist": 14.1
   },
   "cg_v10": {
-    "label": "V10 \u00b7 Across drain (to right bank)",
+    "label": "V10 \u00b7 Across the drain from the footpath, east",
     "eye": [
-      103.033,
-      1.5,
-      -181.13
+      105.887,
+      2.6,
+      -139.256
     ],
     "target": [
-      87.633,
-      1.0,
-      -144.537
+      116.019,
+      5.2,
+      -206.436
     ],
-    "fov": 42.55,
+    "fov": 45.75,
     "ist": 10.7
   }
 }
